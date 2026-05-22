@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAILA-Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+<link rel="manifest" href="favicon/site.webmanifest">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="layout">
+  <!-- Sidebar -->
+  <aside>
+    <div class="logo"><span class="heading"><img src="img.jpg" alt="" width="52px" height="52px"><h1 style="color: white;">ZAILA</h1></span> <h3>Dashboard</h3></div>
+    <input class="search" placeholder="🔍 Search">
+    
+    <div class="nav-section">
+      <div class="nav-label">Application</div>
+      <div class="nav-item">📊 Overview</div>
+      <div class="nav-item">📈 Timeline</div>
+      <div class="nav-item active">📊 Dashboard <span class="nav-badge">1</span></div>
+      <div class="nav-item">👥 Users</div>
+    </div>
+    
+    <div class="nav-section">
+      <div class="nav-label">Others</div>
+      <div class="nav-item">⚡ Activity</div>
+      <div class="nav-item">💬 Messages</div>
+      <div class="nav-item">⚙️ Settings</div>
+    </div>
+    
+    <div class="user-profile">
+      <div class="user-avatar"><h1>ZL</div>
+      <div>
+        <div style="font-weight:600;font-size:14px;">ZAILA PETS COMPANY</div>
+        <div style="font-size:12px;color:var(--muted);">Super Admin</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main>
+    <div class="topbar">
+      <h1>Business Performance</h1>
+      <button class="btn">+ Add Widget</button>
+    </div>
+
+    <!-- Top Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">New Customers</div>
+        <div class="stat-value"><span id="newCust">40,841</span> <span class="stat-change change-up">▲ 5%</span></div>
+        <div class="stat-sub">From 38,124</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Total Revenue</div>
+        <div class="stat-value"><span id="revenue">230,816</span> <span class="stat-change change-down">▼ 5%</span></div>
+        <div class="stat-sub">From 244,124</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Total Orders</div>
+        <div class="stat-value"><span id="orders">520,812</span> <span class="stat-change change-up">▲ 5%</span></div>
+        <div class="stat-sub">From 498,124</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Conversion Rate</div>
+        <div class="stat-value"><span id="conversion">90%</span> <span class="stat-change change-up">▲ 5%</span></div>
+        <div class="stat-sub">From 85%</div>
+      </div>
+    </div>
+
+    <!-- Charts Row -->
+    <div class="charts-grid">
+      <!-- New Customers Bar Chart -->
+      <div class="card">
+        <div class="card-header">New Customers</div>
+        <div class="bar-chart" id="barChart">
+    <div class="chart">
+      <div class="y-axis">
+        <span>400</span>
+        <span>300</span>
+        <span>200</span>
+        <span>100</span>
+        <span>0</span>
+      </div>
+      
+      <div class="bars">
+        <!-- Each .bar-group = one month with 3 stacked segments -->
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:20%;"></div>
+            <div class="segment new" style="height:30%;"></div>
+            <div class="segment unique" style="height:15%;"></div>
+          </div>
+          <div class="label">Jan</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:15%;"></div>
+            <div class="segment new" style="height:25%;"></div>
+            <div class="segment unique" style="height:10%;"></div>
+          </div>
+          <div class="label">Feb</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:20%;"></div>
+            <div class="segment new" style="height:35%;"></div>
+            <div class="segment unique" style="height:15%;"></div>
+          </div>
+          <div class="label">Mar</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:10%;"></div>
+            <div class="segment new" style="height:20%;"></div>
+            <div class="segment unique" style="height:15%;"></div>
+          </div>
+          <div class="label">Apr</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:20%;"></div>
+            <div class="segment new" style="height:30%;"></div>
+            <div class="segment unique" style="height:10%;"></div>
+          </div>
+          <div class="label">May</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:15%;"></div>
+            <div class="segment new" style="height:25%;"></div>
+            <div class="segment unique" style="height:20%;"></div>
+          </div>
+          <div class="label">Jun</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:25%;"></div>
+            <div class="segment new" style="height:35%;"></div>
+            <div class="segment unique" style="height:15%;"></div>
+          </div>
+          <div class="label">Jul</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:10%;"></div>
+            <div class="segment new" style="height:20%;"></div>
+            <div class="segment unique" style="height:10%;"></div>
+          </div>
+          <div class="label">Aug</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:20%;"></div>
+            <div class="segment new" style="height:30%;"></div>
+            <div class="segment unique" style="height:20%;"></div>
+          </div>
+          <div class="label">Sep</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:15%;"></div>
+            <div class="segment new" style="height:25%;"></div>
+            <div class="segment unique" style="height:15%;"></div>
+          </div>
+          <div class="label">Oct</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:25%;"></div>
+            <div class="segment new" style="height:35%;"></div>
+            <div class="segment unique" style="height:10%;"></div>
+          </div>
+          <div class="label">Nov</div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar">
+            <div class="segment loyal" style="height:20%;"></div>
+            <div class="segment new" style="height:30%;"></div>
+            <div class="segment unique" style="height:20%;"></div>
+          </div>
+          <div class="label">Dec</div>
+        </div>
+      </div>
+    </div>
+        </div>
+        <div class="legend">
+          <span><span class="legend-dot" style="background:var(--muted);"></span>Loyal Customers</span>
+          <span><span class="legend-dot" style="background:var(--green);"></span>New Customers</span>
+          <span><span class="legend-dot" style="background:var(--purple);"></span>Unique Customers</span>
+        </div>
+      </div>
+
+      <!-- New Customer Target -->
+      <div class="card">
+        <div class="card-header">New Customer Target</div>
+        <div class="circular">
+          <svg width="140" height="140">
+            <circle cx="70" cy="70" r="60" fill="none" stroke="#2f3358" stroke-width="12"/>
+            <circle id="customerCircle" cx="70" cy="70" r="60" fill="none" stroke="var(--green)" stroke-width="12" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="68"/>
+          </svg>
+          <div class="circular-center">
+            <div class="circular-value">82%</div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:12px;font-size:12px;color:var(--muted);">Customers Target: 82%</div>
+      </div>
+
+      <!-- Product Sale Target -->
+      <div class="card">
+        <div class="card-header">Product Sale Target</div>
+        <div class="circular">
+          <svg width="140" height="140">
+            <circle cx="70" cy="70" r="60" fill="none" stroke="#2f3358" stroke-width="12"/>
+            <circle id="saleCircle" cx="70" cy="70" r="60" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="316"/>
+          </svg>
+          <div class="circular-center">
+            <div class="circular-value">16%</div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:12px;font-size:12px;color:var(--muted);">Sales Target: 16%</div>
+      </div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="charts-grid" style="grid-template-columns:1fr 2fr;">
+      <!-- Revenue by City -->
+      <div class="card">
+        <div class="card-header">Revenue by City</div>
+        <div id="cityList">
+          <div class="city-item">
+            <div class="city-icon" style="background:rgba(255,82,82,0.2);">K</div>
+            <div class="city-name">KARACHI</div>
+           <div><span style="color:var(--muted);font-size:12px;">$90.10</span></div>
+          </div>
+          <div class="city-item">
+            <div class="city-icon" style="background:rgba(0,230,118,0.2);">L</div>
+            <div class="city-name">LAHORE</div>
+            <div><span style="color:var(--muted);font-size:12px;">49.80</span></div>
+          </div>
+          <div class="city-item">
+            <div class="city-icon" style="background:rgba(255,193,7,0.2);">I</div>
+            <div class="city-name">ISLAMABD</div>
+           <div><span style="color:var(--muted);font-size:12px;">$78.90</span></div>
+          </div>
+          <div class="city-item">
+            <div class="city-icon" style="background:rgba(68,138,255,0.2);">M</div>
+            <div class="city-name">MULTAN</div>
+           <div><span style="color:var(--muted);font-size:12px;">$60.10</span></div>
+          </div>
+          <div class="city-item">
+            <div class="city-icon" style="background:rgba(124,77,255,0.2);">S</div>
+            <div class="city-name">SIALKOT</div>
+            <div><span style="color:var(--muted);font-size:12px;">$23.95</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Pets -->
+      <div class="card">
+        <div class="card-header">Top Pets</div>
+        <div><span style="color:var(--muted);font-size:12px;">A/C to Month</span></div>
+        <table>
+          <tr>
+            <th>PETS</th>
+            <th>client</th>
+            <th>NET SALES</th>
+            <th>GROWTH</th>
+            <th>REVENUE</th>
+            <th>STATUS</th>
+          </tr>
+          <tr>
+            <td><div class="product-cell"><div class="product-img"><img src="1.jpg" alt="" width="32px" height="32px"></div><div>DOGS<br><span style="color:var(--muted);font-size:12px;">American</span></div></div></td>
+            <td>1K+</td>
+            <td>4,723</td>
+            <td style="color:var(--green);">+42%</td>
+            <td>$3,568,000</td>
+            <td><span class="status-badge status-draft">DRAFT</span></td>
+          </tr>
+          <tr>
+            <td><div class="product-cell"><div class="product-img"><img src="./2.png" alt="" width="32px" height="32px"></div><div>CATS<br><span style="color:var(--muted);font-size:12px;">Korean</span></div></div></td>
+            <td>2.3K+</td>
+            <td>4,723</td>
+            <td style="color:var(--green);">+30%</td>
+            <td>$3,568,000</td>
+            <td><span class="status-badge status-sold">SOLD</span></td>
+          </tr>
+          <tr>
+            <td><div class="product-cell"><div class="product-img"><img src="3.jpg" alt="" width="32px" height="32px"></div><div>RABBITS<br><span style="color:var(--muted);font-size:12px;">African</span></div></div></td>
+            <td>3.2K+</td>
+            <td>4,723</td>
+            <td style="color:var(--green);">+21%</td>
+            <td>$3,568,000</td>
+            <td><span class="status-badge status-sold">SOLD</span></td>
+          </tr>
+          <tr>
+            <td><div class="product-cell"><div class="product-img"><img src="4.jpg" alt="" width="32px" height="32px"></div><div>BIRDS<br><span style="color:var(--muted);font-size:12px;">Turkish</span></div></div></td>
+            <td>3K+</td>
+            <td>4,723</td>
+            <td style="color:var(--green);">+26%</td>
+            <td>$3,568,000</td>
+            <td><span class="status-badge status-paid">PAID</span></td>
+          </tr>
+        </table>
+        </div>
+      </div>
+      <div class="last">
+         <h4 style="color: --muted;">For other APPS Performance</h4>
+         <br>
+           <a href="#" target="_blank" rel="noopener noreferrer" class="Y-H"><i class="fa-brands fa-youtube Y-H"></i>Youtube</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+           <a href="#" target="_blank" rel="noopener noreferrer" class="L-H"><i class="fa-brands fa-linkedin L-H"></i>LinkedIn</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+           <a href="#" target="_blank" rel="noopener noreferrer" class="I-H"><i class="fa-brands fa-instagram I-H"></i>Instagram</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+           <a href="#" target="_blank" rel="noopener noreferrer" class="F-H"><i class="fa-brands fa-facebook F-H"></i>Facebook</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+           <a href="#" target="_blank" rel="noopener noreferrer" class="T-H"><i class="fa-brands fa-tiktok T-H"></i>Tiktok</a>
+      </div>
+    
+  </main>
+</div>
+</body>
+</html>
